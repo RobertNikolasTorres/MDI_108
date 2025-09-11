@@ -9,9 +9,11 @@ import SwiftUI
 
 @main
 struct MDI_108App: App {
+//    let persistenceController = PersistenceController.shared
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootView()
         }
     }
 }
